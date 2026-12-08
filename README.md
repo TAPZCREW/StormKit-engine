@@ -1,14 +1,22 @@
-# StormKit Engine
-[![License](https://img.shields.io/badge/License-GNU%20GPLv3-blue.svg)](https://opensource.org/license/gpl-3-0)
+# StormKit engine
 
-StormKit Engine is my personal C++ game engine.
+<div align="center">
+  <img src="icons/icon.png" alt="Logo StormKit" width="200" height="200"/>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/License-LGPLv3-blue.svg" alt="Logo StormKit" href="https://opensource.org/licenses/lgpl-3-0"/>
+</div>
+
+<h2 align="center"><em>My personal C++ Game engine</em></h2>
+
+## Project Health
+
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/2dd182e2c2b74ea2ada2384c96e9304d)](https://app.codacy.com/gh/TapzCrew/StormKit-engine/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
 | OS      | Status                                                                                                                                                                                                                     |
 | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Linux        | [![Linux](https://github.com/TapzCrew/StormKit-Engine/actions/workflows/Linux.yml/badge.svg)](https://github.com/TapzCrew/StormKit-Engine/actions/workflows/Linux.yml)                                                       |
-| Windows-LLVM | [![Windows](https://github.com/TapzCrew/StormKit-Engine/actions/workflows/Windows.yml/badge.svg)](https://github.com/TapzCrew/StormKit-Engine/actions/workflows/Windows-LLVM.yml)
-| macOS        | [![macOS](https://github.com/TapzCrew/StormKit-Engine/actions/workflows/macOS.yml/badge.svg)](https://github.com/TapzCrew/StormKit-Engine/actions/workflows/macOS.yml)                                                                   |
+| Linux   | [![Linux](https://github.com/TapzCrew/StormKit-engine/actions/workflows/linux.yml/badge.svg)](https://github.com/TapzCrew/StormKit-engine/actions/workflows/linux.yml)                                                       |
+| Windows | [![Windows](https://github.com/TapzCrew/StormKit-engine/actions/workflows/windows.yml/badge.svg)](https://github.com/TapzCrew/StormKit-engine/actions/workflows/windows.yml)
+| macOS   | [![macOS](https://github.com/TapzCrew/StormKit-engine/actions/workflows/macos.yml/badge.svg)](https://github.com/TapzCrew/StormKit-engine/actions/workflows/macos.yml)                                                                   |
 
-## Getting Started
-
-- [Install](INSTALL.md)
